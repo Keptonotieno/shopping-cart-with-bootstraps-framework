@@ -1,0 +1,50 @@
+body {
+            background: linear-gradient(135deg, #1938c5 0%, #933dea 100%);
+            min-height: 100vh;
+        }
+        
+        .cart-container {
+            backdrop-filter: blur(10px);
+            background: #fffffff2;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-image {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .quantity-input {
+            width: 70px;
+        }
+        
+        .cart-item {
+            transition: all 0.3s ease;
+        }
+        
+        .cart-item:hover {
+            background-color: rgba(0, 123, 255, 0.05);
+        }
+        
+        .total-section {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: #ffffff;
+            border-radius: 10px;
+        }
+        
+        .discount-applied {
+            animation: pulse 0.5s ease-in-out;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .empty-cart {
+            opacity: 0.6;
+        }
